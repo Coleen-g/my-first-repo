@@ -58,7 +58,7 @@ export default function App() {
         <View style={styles.inputContainer}>
           <TextInput
             style={styles.textInput}
-            placeholder="Type a message"
+            placeholder="Type a mensahe"
             value={inputText}
             onChangeText={setInputText}
             multiline
